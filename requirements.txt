@@ -1,0 +1,17 @@
+﻿torch>=2.0
+torchvision
+transformers>=4.40
+ultralytics>=8.0
+opencv-python
+numpy
+pandas
+openai-whisper
+streamlit
+fastapi
+uvicorn
+folium
+matplotlib
+pytest
+pytest-cov
+tqdm
+requests
