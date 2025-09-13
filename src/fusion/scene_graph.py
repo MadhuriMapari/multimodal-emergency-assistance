@@ -1,7 +1,17 @@
-﻿def fuse(detections: list, transcript: str, metadata: dict) -> dict:
+﻿# The function that merges vision, audio, and metadata into
+# a single structured description of the emergency scene.
+# src/fusion/scene_graph.py
+from typing import Any, Dict, List, Optional
+
+
+def fuse(
+    detections: List[Dict[str, Any]],
+    transcript: str,
+    metadata: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
     return {
-        "objects": detections,
-        "transcript": transcript,
+        "objects": detections or [],
+        "transcript": transcript or "",
         "metadata": metadata or {},
-        "confidence": {"overall": 0.7}
+        "confidence": {"overall": 0.7},
     }

@@ -1,0 +1,35 @@
+{
+  "objects": [
+    {
+      "label": "person",
+      "confidence": 0.49609375,
+      "bbox": [
+        38,
+        679,
+        637,
+        1914
+      ]
+    },
+    {
+      "label": "airplane",
+      "confidence": 0.484375,
+      "bbox": [
+        33,
+        660,
+        1144,
+        1917
+      ]
+    }
+  ],
+  "transcript": "pical",
+  "metadata": {
+    "gps": [
+      -41.3,
+      174.8
+    ],
+    "ts": "2025-09-13T10:00:00Z"
+  },
+  "confidence": {
+    "overall": 0.7
+  }
+}

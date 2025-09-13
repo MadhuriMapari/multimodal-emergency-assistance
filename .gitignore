@@ -1,11 +1,36 @@
-﻿__pycache__/
+﻿# Python
+__pycache__/
 *.pyc
 .venv/
 .env
 .env.*
-.cache/
+.pytest_cache/
+
+# Packaging/build artifacts
 dist/
 build/
 *.egg-info/
-data/*/
-!data/sample/
+
+# Models / weights / exports
+*.pt
+*.pth
+*.onnx
+
+# Media (keep samples tiny; ignore large/raw media)
+*.mp4
+*.m4a
+*.flac
+*.wav
+
+# Caches / OS / IDE
+.cache/
+.DS_Store
+Thumbs.db
+.vscode/
+#data/*/
+
+# Allow tiny samples
+!data/sample/*.wav
+!data/sample/*.mp3
+!data/sample/*.jpg
+!data/sample/*.png

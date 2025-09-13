@@ -1,17 +1,9 @@
-﻿torch>=2.0
-torchvision
-transformers>=4.40
-ultralytics>=8.0
-opencv-python
-numpy
-pandas
+﻿# Core dependencies
+ultralytics > 8.2
 openai-whisper
-streamlit
-fastapi
-uvicorn
-folium
-matplotlib
+
+# Testing
 pytest
-pytest-cov
-tqdm
-requests
+
+# Utilities
+python-dotenv>=1.0
